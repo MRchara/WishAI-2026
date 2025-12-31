@@ -1,0 +1,143 @@
+:root {
+  --bg-dark: #0b1220;
+  --card-dark: #1e293b;
+  --primary: #6366f1;
+  --accent-pink: #ec4899;
+  --accent-green: #22c55e;
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+}
+
+.app-container {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(11,18,32,0.92), rgba(11,18,32,0.92)),
+    url("https://images.unsplash.com/photo-1513151233558-d860c5398176");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 24px;
+  font-family: Inter, sans-serif;
+}
+
+.form-card,
+.preview-card {
+  width: 360px;
+  background: var(--card-dark);
+  padding: 28px;
+  border-radius: 18px;
+  color: var(--text-main);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.year {
+  font-size: 42px;
+  background: linear-gradient(90deg, var(--primary), var(--accent-pink));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.input,
+.language-select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #111827;
+  color: white;
+}
+
+.relationships {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.relation-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  background: #111827;
+  border: 1px solid #374151;
+  color: white;
+}
+
+.relation-btn.active {
+  background: linear-gradient(90deg, var(--primary), var(--accent-pink));
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(90deg, var(--primary), #8b5cf6);
+  color: white;
+  cursor: pointer;
+}
+
+.anime-btn {
+  background: linear-gradient(90deg, var(--accent-pink), #8b5cf6);
+}
+
+.form-card.anime {
+  background:
+    linear-gradient(rgba(17,24,39,0.9), rgba(17,24,39,0.9)),
+    url("https://images.unsplash.com/photo-1606112219348-204d7d8b94ee");
+  background-size: cover;
+}
+
+.preview-card {
+  position: relative;
+}
+
+.preview-2026 {
+  position: absolute;
+  right: -10px;
+  top: -20px;
+  font-size: 120px;
+  opacity: 0.07;
+}
+
+.preview-box {
+  background: white;
+  color: black;
+  padding: 16px;
+  border-radius: 14px;
+  white-space: pre-line;
+}
+
+.btn-whatsapp {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  padding: 12px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, var(--accent-green), #16a34a);
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+  .form-card,
+  .preview-card {
+    width: 100%;
+  }
+}
